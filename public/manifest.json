@@ -1,0 +1,540 @@
+{
+  "schema": "silexia-cas-manifest/v2",
+  "buildVersion": "cas-f803f44d1a79",
+  "generatedAt": "2026-11-27T03:09:17.943Z",
+  "chunkSizeBytes": 4194304,
+  "uniqueChunks": 14,
+  "totalBytes": 10027036,
+  "priorities": {
+    "boot": {
+      "fileCount": 7,
+      "chunkCount": 7,
+      "totalBytes": 1522531
+    },
+    "zones": {
+      "fileCount": 5,
+      "chunkCount": 5,
+      "totalBytes": 1117225
+    },
+    "media": {
+      "fileCount": 1,
+      "chunkCount": 2,
+      "totalBytes": 7387280
+    }
+  },
+  "groups": {
+    "critical": {
+      "fileCount": 7,
+      "totalBytes": 1522531
+    },
+    "deferred": {
+      "fileCount": 6,
+      "totalBytes": 8504505
+    }
+  },
+  "files": [
+    {
+      "order": 0,
+      "path": "critical/ui/client-profile.json",
+      "vfsPath": "/gamefiles/critical/ui/client-profile.json",
+      "size": 214,
+      "sha256": "86338bc41a3f6588bd99d94c9b32436ab48cc7e2c2245c70d70754096b0b54b8",
+      "priority": "boot",
+      "group": "critical",
+      "chunked": false,
+      "chunks": [
+        {
+          "index": 0,
+          "hash": "86338bc41a3f6588bd99d94c9b32436ab48cc7e2c2245c70d70754096b0b54b8",
+          "url": "/chunks/86338bc41a3f6588bd99d94c9b32436ab48cc7e2c2245c70d70754096b0b54b8",
+          "mirrors": [
+            "/chunks/86338bc41a3f6588bd99d94c9b32436ab48cc7e2c2245c70d70754096b0b54b8"
+          ],
+          "offset": 0,
+          "size": 214,
+          "final": true
+        }
+      ],
+      "parts": [
+        {
+          "index": 0,
+          "hash": "86338bc41a3f6588bd99d94c9b32436ab48cc7e2c2245c70d70754096b0b54b8",
+          "url": "/chunks/86338bc41a3f6588bd99d94c9b32436ab48cc7e2c2245c70d70754096b0b54b8",
+          "mirrors": [
+            "/chunks/86338bc41a3f6588bd99d94c9b32436ab48cc7e2c2245c70d70754096b0b54b8"
+          ],
+          "offset": 0,
+          "size": 214,
+          "final": true
+        }
+      ],
+      "buildVersion": "cas-f803f44d1a79"
+    },
+    {
+      "order": 1,
+      "path": "critical/ui/icon.png",
+      "vfsPath": "/gamefiles/critical/ui/icon.png",
+      "size": 70538,
+      "sha256": "d8b2f1fb1db62a88174a0e4bd15dba4affcd361b9250384868e1fd7eb3bf0528",
+      "priority": "boot",
+      "group": "critical",
+      "chunked": false,
+      "chunks": [
+        {
+          "index": 0,
+          "hash": "d8b2f1fb1db62a88174a0e4bd15dba4affcd361b9250384868e1fd7eb3bf0528",
+          "url": "/chunks/d8b2f1fb1db62a88174a0e4bd15dba4affcd361b9250384868e1fd7eb3bf0528",
+          "mirrors": [
+            "/chunks/d8b2f1fb1db62a88174a0e4bd15dba4affcd361b9250384868e1fd7eb3bf0528"
+          ],
+          "offset": 0,
+          "size": 70538,
+          "final": true
+        }
+      ],
+      "parts": [
+        {
+          "index": 0,
+          "hash": "d8b2f1fb1db62a88174a0e4bd15dba4affcd361b9250384868e1fd7eb3bf0528",
+          "url": "/chunks/d8b2f1fb1db62a88174a0e4bd15dba4affcd361b9250384868e1fd7eb3bf0528",
+          "mirrors": [
+            "/chunks/d8b2f1fb1db62a88174a0e4bd15dba4affcd361b9250384868e1fd7eb3bf0528"
+          ],
+          "offset": 0,
+          "size": 70538,
+          "final": true
+        }
+      ],
+      "buildVersion": "cas-f803f44d1a79"
+    },
+    {
+      "order": 2,
+      "path": "critical/ui/brand_bg.jpg",
+      "vfsPath": "/gamefiles/critical/ui/brand_bg.jpg",
+      "size": 76014,
+      "sha256": "87574755b50cf1308ab849c7bfcc3daca6fcd298b7d3a194bc0b4212bd408c02",
+      "priority": "boot",
+      "group": "critical",
+      "chunked": false,
+      "chunks": [
+        {
+          "index": 0,
+          "hash": "87574755b50cf1308ab849c7bfcc3daca6fcd298b7d3a194bc0b4212bd408c02",
+          "url": "/chunks/87574755b50cf1308ab849c7bfcc3daca6fcd298b7d3a194bc0b4212bd408c02",
+          "mirrors": [
+            "/chunks/87574755b50cf1308ab849c7bfcc3daca6fcd298b7d3a194bc0b4212bd408c02"
+          ],
+          "offset": 0,
+          "size": 76014,
+          "final": true
+        }
+      ],
+      "parts": [
+        {
+          "index": 0,
+          "hash": "87574755b50cf1308ab849c7bfcc3daca6fcd298b7d3a194bc0b4212bd408c02",
+          "url": "/chunks/87574755b50cf1308ab849c7bfcc3daca6fcd298b7d3a194bc0b4212bd408c02",
+          "mirrors": [
+            "/chunks/87574755b50cf1308ab849c7bfcc3daca6fcd298b7d3a194bc0b4212bd408c02"
+          ],
+          "offset": 0,
+          "size": 76014,
+          "final": true
+        }
+      ],
+      "buildVersion": "cas-f803f44d1a79"
+    },
+    {
+      "order": 3,
+      "path": "critical/ui/logo.png",
+      "vfsPath": "/gamefiles/critical/ui/logo.png",
+      "size": 170073,
+      "sha256": "a282866ca89ec4517e18d6f8e11053a28dbf02bbb285a1ce70d614117bf4e36f",
+      "priority": "boot",
+      "group": "critical",
+      "chunked": false,
+      "chunks": [
+        {
+          "index": 0,
+          "hash": "a282866ca89ec4517e18d6f8e11053a28dbf02bbb285a1ce70d614117bf4e36f",
+          "url": "/chunks/a282866ca89ec4517e18d6f8e11053a28dbf02bbb285a1ce70d614117bf4e36f",
+          "mirrors": [
+            "/chunks/a282866ca89ec4517e18d6f8e11053a28dbf02bbb285a1ce70d614117bf4e36f"
+          ],
+          "offset": 0,
+          "size": 170073,
+          "final": true
+        }
+      ],
+      "parts": [
+        {
+          "index": 0,
+          "hash": "a282866ca89ec4517e18d6f8e11053a28dbf02bbb285a1ce70d614117bf4e36f",
+          "url": "/chunks/a282866ca89ec4517e18d6f8e11053a28dbf02bbb285a1ce70d614117bf4e36f",
+          "mirrors": [
+            "/chunks/a282866ca89ec4517e18d6f8e11053a28dbf02bbb285a1ce70d614117bf4e36f"
+          ],
+          "offset": 0,
+          "size": 170073,
+          "final": true
+        }
+      ],
+      "buildVersion": "cas-f803f44d1a79"
+    },
+    {
+      "order": 4,
+      "path": "critical/hero/hero_03.jpg",
+      "vfsPath": "/gamefiles/critical/hero/hero_03.jpg",
+      "size": 343125,
+      "sha256": "de3ea092a31987c884bea1ca62217f38919c1c9c53bdd908fff8070d981aedc6",
+      "priority": "boot",
+      "group": "critical",
+      "chunked": false,
+      "chunks": [
+        {
+          "index": 0,
+          "hash": "de3ea092a31987c884bea1ca62217f38919c1c9c53bdd908fff8070d981aedc6",
+          "url": "/chunks/de3ea092a31987c884bea1ca62217f38919c1c9c53bdd908fff8070d981aedc6",
+          "mirrors": [
+            "/chunks/de3ea092a31987c884bea1ca62217f38919c1c9c53bdd908fff8070d981aedc6"
+          ],
+          "offset": 0,
+          "size": 343125,
+          "final": true
+        }
+      ],
+      "parts": [
+        {
+          "index": 0,
+          "hash": "de3ea092a31987c884bea1ca62217f38919c1c9c53bdd908fff8070d981aedc6",
+          "url": "/chunks/de3ea092a31987c884bea1ca62217f38919c1c9c53bdd908fff8070d981aedc6",
+          "mirrors": [
+            "/chunks/de3ea092a31987c884bea1ca62217f38919c1c9c53bdd908fff8070d981aedc6"
+          ],
+          "offset": 0,
+          "size": 343125,
+          "final": true
+        }
+      ],
+      "buildVersion": "cas-f803f44d1a79"
+    },
+    {
+      "order": 5,
+      "path": "critical/hero/hero_02.jpg",
+      "vfsPath": "/gamefiles/critical/hero/hero_02.jpg",
+      "size": 398432,
+      "sha256": "662572726e50992ad51c7c93d31576c74c75549ff97c680c6001a9af03ffd394",
+      "priority": "boot",
+      "group": "critical",
+      "chunked": false,
+      "chunks": [
+        {
+          "index": 0,
+          "hash": "662572726e50992ad51c7c93d31576c74c75549ff97c680c6001a9af03ffd394",
+          "url": "/chunks/662572726e50992ad51c7c93d31576c74c75549ff97c680c6001a9af03ffd394",
+          "mirrors": [
+            "/chunks/662572726e50992ad51c7c93d31576c74c75549ff97c680c6001a9af03ffd394"
+          ],
+          "offset": 0,
+          "size": 398432,
+          "final": true
+        }
+      ],
+      "parts": [
+        {
+          "index": 0,
+          "hash": "662572726e50992ad51c7c93d31576c74c75549ff97c680c6001a9af03ffd394",
+          "url": "/chunks/662572726e50992ad51c7c93d31576c74c75549ff97c680c6001a9af03ffd394",
+          "mirrors": [
+            "/chunks/662572726e50992ad51c7c93d31576c74c75549ff97c680c6001a9af03ffd394"
+          ],
+          "offset": 0,
+          "size": 398432,
+          "final": true
+        }
+      ],
+      "buildVersion": "cas-f803f44d1a79"
+    },
+    {
+      "order": 6,
+      "path": "critical/hero/hero_01.jpg",
+      "vfsPath": "/gamefiles/critical/hero/hero_01.jpg",
+      "size": 464135,
+      "sha256": "f6082cfd255ead4b74e860d2b659cf5fc21c958e95707c880b850d2c127280a3",
+      "priority": "boot",
+      "group": "critical",
+      "chunked": false,
+      "chunks": [
+        {
+          "index": 0,
+          "hash": "f6082cfd255ead4b74e860d2b659cf5fc21c958e95707c880b850d2c127280a3",
+          "url": "/chunks/f6082cfd255ead4b74e860d2b659cf5fc21c958e95707c880b850d2c127280a3",
+          "mirrors": [
+            "/chunks/f6082cfd255ead4b74e860d2b659cf5fc21c958e95707c880b850d2c127280a3"
+          ],
+          "offset": 0,
+          "size": 464135,
+          "final": true
+        }
+      ],
+      "parts": [
+        {
+          "index": 0,
+          "hash": "f6082cfd255ead4b74e860d2b659cf5fc21c958e95707c880b850d2c127280a3",
+          "url": "/chunks/f6082cfd255ead4b74e860d2b659cf5fc21c958e95707c880b850d2c127280a3",
+          "mirrors": [
+            "/chunks/f6082cfd255ead4b74e860d2b659cf5fc21c958e95707c880b850d2c127280a3"
+          ],
+          "offset": 0,
+          "size": 464135,
+          "final": true
+        }
+      ],
+      "buildVersion": "cas-f803f44d1a79"
+    },
+    {
+      "order": 7,
+      "path": "deferred/gallery/trailer_poster.jpg",
+      "vfsPath": "/gamefiles/deferred/gallery/trailer_poster.jpg",
+      "size": 43736,
+      "sha256": "c92352c180a2bc10ef9239df8967f844249721a2997f40e2b753fa8c3d11629f",
+      "priority": "zones",
+      "group": "deferred",
+      "chunked": false,
+      "chunks": [
+        {
+          "index": 0,
+          "hash": "c92352c180a2bc10ef9239df8967f844249721a2997f40e2b753fa8c3d11629f",
+          "url": "/chunks/c92352c180a2bc10ef9239df8967f844249721a2997f40e2b753fa8c3d11629f",
+          "mirrors": [
+            "/chunks/c92352c180a2bc10ef9239df8967f844249721a2997f40e2b753fa8c3d11629f"
+          ],
+          "offset": 0,
+          "size": 43736,
+          "final": true
+        }
+      ],
+      "parts": [
+        {
+          "index": 0,
+          "hash": "c92352c180a2bc10ef9239df8967f844249721a2997f40e2b753fa8c3d11629f",
+          "url": "/chunks/c92352c180a2bc10ef9239df8967f844249721a2997f40e2b753fa8c3d11629f",
+          "mirrors": [
+            "/chunks/c92352c180a2bc10ef9239df8967f844249721a2997f40e2b753fa8c3d11629f"
+          ],
+          "offset": 0,
+          "size": 43736,
+          "final": true
+        }
+      ],
+      "buildVersion": "cas-f803f44d1a79"
+    },
+    {
+      "order": 8,
+      "path": "deferred/gallery/palms_tr.png",
+      "vfsPath": "/gamefiles/deferred/gallery/palms_tr.png",
+      "size": 138603,
+      "sha256": "e9a41269f19c86757fe7af0350aaf3d39c7699039ef5279bdae2a299d76ecc32",
+      "priority": "zones",
+      "group": "deferred",
+      "chunked": false,
+      "chunks": [
+        {
+          "index": 0,
+          "hash": "e9a41269f19c86757fe7af0350aaf3d39c7699039ef5279bdae2a299d76ecc32",
+          "url": "/chunks/e9a41269f19c86757fe7af0350aaf3d39c7699039ef5279bdae2a299d76ecc32",
+          "mirrors": [
+            "/chunks/e9a41269f19c86757fe7af0350aaf3d39c7699039ef5279bdae2a299d76ecc32"
+          ],
+          "offset": 0,
+          "size": 138603,
+          "final": true
+        }
+      ],
+      "parts": [
+        {
+          "index": 0,
+          "hash": "e9a41269f19c86757fe7af0350aaf3d39c7699039ef5279bdae2a299d76ecc32",
+          "url": "/chunks/e9a41269f19c86757fe7af0350aaf3d39c7699039ef5279bdae2a299d76ecc32",
+          "mirrors": [
+            "/chunks/e9a41269f19c86757fe7af0350aaf3d39c7699039ef5279bdae2a299d76ecc32"
+          ],
+          "offset": 0,
+          "size": 138603,
+          "final": true
+        }
+      ],
+      "buildVersion": "cas-f803f44d1a79"
+    },
+    {
+      "order": 9,
+      "path": "deferred/gallery/palms_bl.png",
+      "vfsPath": "/gamefiles/deferred/gallery/palms_bl.png",
+      "size": 190219,
+      "sha256": "58aff6ca3e94ba6dd1fdfad3b812d017ca9e3922a5f9bded67f75edd1835c90a",
+      "priority": "zones",
+      "group": "deferred",
+      "chunked": false,
+      "chunks": [
+        {
+          "index": 0,
+          "hash": "58aff6ca3e94ba6dd1fdfad3b812d017ca9e3922a5f9bded67f75edd1835c90a",
+          "url": "/chunks/58aff6ca3e94ba6dd1fdfad3b812d017ca9e3922a5f9bded67f75edd1835c90a",
+          "mirrors": [
+            "/chunks/58aff6ca3e94ba6dd1fdfad3b812d017ca9e3922a5f9bded67f75edd1835c90a"
+          ],
+          "offset": 0,
+          "size": 190219,
+          "final": true
+        }
+      ],
+      "parts": [
+        {
+          "index": 0,
+          "hash": "58aff6ca3e94ba6dd1fdfad3b812d017ca9e3922a5f9bded67f75edd1835c90a",
+          "url": "/chunks/58aff6ca3e94ba6dd1fdfad3b812d017ca9e3922a5f9bded67f75edd1835c90a",
+          "mirrors": [
+            "/chunks/58aff6ca3e94ba6dd1fdfad3b812d017ca9e3922a5f9bded67f75edd1835c90a"
+          ],
+          "offset": 0,
+          "size": 190219,
+          "final": true
+        }
+      ],
+      "buildVersion": "cas-f803f44d1a79"
+    },
+    {
+      "order": 10,
+      "path": "deferred/gallery/hero_05.jpg",
+      "vfsPath": "/gamefiles/deferred/gallery/hero_05.jpg",
+      "size": 320906,
+      "sha256": "8d81b7172677fb34b2be0354b25f66d6e4a84dd5475ee4e1074d6a1672ac8b72",
+      "priority": "zones",
+      "group": "deferred",
+      "chunked": false,
+      "chunks": [
+        {
+          "index": 0,
+          "hash": "8d81b7172677fb34b2be0354b25f66d6e4a84dd5475ee4e1074d6a1672ac8b72",
+          "url": "/chunks/8d81b7172677fb34b2be0354b25f66d6e4a84dd5475ee4e1074d6a1672ac8b72",
+          "mirrors": [
+            "/chunks/8d81b7172677fb34b2be0354b25f66d6e4a84dd5475ee4e1074d6a1672ac8b72"
+          ],
+          "offset": 0,
+          "size": 320906,
+          "final": true
+        }
+      ],
+      "parts": [
+        {
+          "index": 0,
+          "hash": "8d81b7172677fb34b2be0354b25f66d6e4a84dd5475ee4e1074d6a1672ac8b72",
+          "url": "/chunks/8d81b7172677fb34b2be0354b25f66d6e4a84dd5475ee4e1074d6a1672ac8b72",
+          "mirrors": [
+            "/chunks/8d81b7172677fb34b2be0354b25f66d6e4a84dd5475ee4e1074d6a1672ac8b72"
+          ],
+          "offset": 0,
+          "size": 320906,
+          "final": true
+        }
+      ],
+      "buildVersion": "cas-f803f44d1a79"
+    },
+    {
+      "order": 11,
+      "path": "deferred/gallery/hero_04.jpg",
+      "vfsPath": "/gamefiles/deferred/gallery/hero_04.jpg",
+      "size": 423761,
+      "sha256": "63f892d3e9c4e4fc4f71516a243ee4cf416f91a1acbbaa91370a043f5be165c5",
+      "priority": "zones",
+      "group": "deferred",
+      "chunked": false,
+      "chunks": [
+        {
+          "index": 0,
+          "hash": "63f892d3e9c4e4fc4f71516a243ee4cf416f91a1acbbaa91370a043f5be165c5",
+          "url": "/chunks/63f892d3e9c4e4fc4f71516a243ee4cf416f91a1acbbaa91370a043f5be165c5",
+          "mirrors": [
+            "/chunks/63f892d3e9c4e4fc4f71516a243ee4cf416f91a1acbbaa91370a043f5be165c5"
+          ],
+          "offset": 0,
+          "size": 423761,
+          "final": true
+        }
+      ],
+      "parts": [
+        {
+          "index": 0,
+          "hash": "63f892d3e9c4e4fc4f71516a243ee4cf416f91a1acbbaa91370a043f5be165c5",
+          "url": "/chunks/63f892d3e9c4e4fc4f71516a243ee4cf416f91a1acbbaa91370a043f5be165c5",
+          "mirrors": [
+            "/chunks/63f892d3e9c4e4fc4f71516a243ee4cf416f91a1acbbaa91370a043f5be165c5"
+          ],
+          "offset": 0,
+          "size": 423761,
+          "final": true
+        }
+      ],
+      "buildVersion": "cas-f803f44d1a79"
+    },
+    {
+      "order": 12,
+      "path": "deferred/video/trailer_01.mp4",
+      "vfsPath": "/gamefiles/deferred/video/trailer_01.mp4",
+      "size": 7387280,
+      "sha256": "64d6ca7632f8c7e39332ec003150253cac6a0f5dfd32db735fd4f84c720ced96",
+      "priority": "media",
+      "group": "deferred",
+      "chunked": true,
+      "chunks": [
+        {
+          "index": 0,
+          "hash": "b5d933d721b975f8cd4a1cde37b243f37c2bdcd8a3f8b33bb45e1299a0b5d0cd",
+          "url": "/chunks/b5d933d721b975f8cd4a1cde37b243f37c2bdcd8a3f8b33bb45e1299a0b5d0cd",
+          "mirrors": [
+            "/chunks/b5d933d721b975f8cd4a1cde37b243f37c2bdcd8a3f8b33bb45e1299a0b5d0cd"
+          ],
+          "offset": 0,
+          "size": 4194304,
+          "final": false
+        },
+        {
+          "index": 1,
+          "hash": "6f091aac0443bb773c6d14d1a651813d92a4680010b84170d7843701e1004b11",
+          "url": "/chunks/6f091aac0443bb773c6d14d1a651813d92a4680010b84170d7843701e1004b11",
+          "mirrors": [
+            "/chunks/6f091aac0443bb773c6d14d1a651813d92a4680010b84170d7843701e1004b11"
+          ],
+          "offset": 4194304,
+          "size": 3192976,
+          "final": true
+        }
+      ],
+      "parts": [
+        {
+          "index": 0,
+          "hash": "b5d933d721b975f8cd4a1cde37b243f37c2bdcd8a3f8b33bb45e1299a0b5d0cd",
+          "url": "/chunks/b5d933d721b975f8cd4a1cde37b243f37c2bdcd8a3f8b33bb45e1299a0b5d0cd",
+          "mirrors": [
+            "/chunks/b5d933d721b975f8cd4a1cde37b243f37c2bdcd8a3f8b33bb45e1299a0b5d0cd"
+          ],
+          "offset": 0,
+          "size": 4194304,
+          "final": false
+        },
+        {
+          "index": 1,
+          "hash": "6f091aac0443bb773c6d14d1a651813d92a4680010b84170d7843701e1004b11",
+          "url": "/chunks/6f091aac0443bb773c6d14d1a651813d92a4680010b84170d7843701e1004b11",
+          "mirrors": [
+            "/chunks/6f091aac0443bb773c6d14d1a651813d92a4680010b84170d7843701e1004b11"
+          ],
+          "offset": 4194304,
+          "size": 3192976,
+          "final": true
+        }
+      ],
+      "buildVersion": "cas-f803f44d1a79"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+.netlify/
+node_modules/
+data/
+tools/
+engine-build/build-emscripten/
+engine-build/third_party/

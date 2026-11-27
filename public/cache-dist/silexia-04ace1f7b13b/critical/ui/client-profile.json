@@ -1,0 +1,7 @@
+﻿{
+  "client": "Silexia PlayGTA6 Web Client",
+  "engine": "pxty64fix v1.3.8 Ultra",
+  "targetResolution": "1920x1080",
+  "pipelineProfiles": ["gtx1650", "hd720", "ultra1080", "turbo"],
+  "shaderPrewarm": true
+}

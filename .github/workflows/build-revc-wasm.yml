@@ -1,0 +1,66 @@
+name: Build reVC WASM (Emscripten Reproducible)
+
+on:
+  workflow_dispatch:
+    inputs:
+      revc_repo:
+        description: "URL del repositorio reVC (con librw)"
+        required: true
+        type: string
+      revc_ref:
+        description: "Commit SHA o tag pinneado de reVC"
+        required: true
+        type: string
+  push:
+    paths:
+      - "engine-build/**"
+      - "public/engine/loader.js"
+      - ".github/workflows/build-revc-wasm.yml"
+
+jobs:
+  build-revc-wasm:
+    runs-on: ubuntu-24.04
+    env:
+      EMSDK_VERSION: "3.1.64"
+    steps:
+      - name: Checkout Silexia Web
+        uses: actions/checkout@v4
+
+      - name: Instalar dependencias de build (cmake, ninja, openal headers)
+        run: sudo apt-get update && sudo apt-get install -y cmake ninja-build python3
+
+      - name: Setup Emscripten SDK pinneado (${{ env.EMSDK_VERSION }})
+        uses: mymindstorm/setup-emsdk@v14
+        with:
+          version: ${{ env.EMSDK_VERSION }}
+          actions-cache-folder: emsdk-cache
+
+      - name: Verificar versión exacta de emcc
+        run: |
+          emcc --version
+          emcc --version | grep -F "${EMSDK_VERSION}"
+
+      - name: Validar scripts y tests de cola de descarga
+        run: |
+          node --check engine-build/build-revc.mjs
+          node --check public/engine/loader.js
+          node scripts/test-download-queue.mjs
+
+      - name: Clonar reVC (si se ejecutó workflow_dispatch con repo)
+        if: ${{ inputs.revc_repo != '' }}
+        run: |
+          git clone --recursive "${{ inputs.revc_repo }}" engine-build/third_party/reVC
+          git -C engine-build/third_party/reVC checkout "${{ inputs.revc_ref }}"
+          git -C engine-build/third_party/reVC submodule update --init --recursive
+
+      - name: Compilar reVC a WASM y validar presupuesto <= 24 MB
+        if: ${{ inputs.revc_repo != '' }}
+        run: node engine-build/build-revc.mjs
+
+      - name: Subir artefactos /engine/ (game.js, game.wasm, engine-manifest.json)
+        if: ${{ inputs.revc_repo != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: silexia-revc-wasm-${{ env.EMSDK_VERSION }}
+          path: public/engine/
+          if-no-files-found: error
